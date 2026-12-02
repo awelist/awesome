@@ -123,6 +123,7 @@ Accelerate scientific research with computational models, quantitative math tool
 - **[Awesome Audio Engineering](https://github.com/brandonhimpfen/awesome-audio-engineering):** Digital audio workstations (DAWs), DSP plugins, spatial audio toolkits, and acoustic analysis frameworks.
 - **[Awesome Civil Engineering](https://github.com/brandonhimpfen/awesome-civil-engineering):** Structural design software, drafting tools, surveying libraries, and transportation modeling frameworks.
 - **[Awesome Drone Engineers](https://github.com/brandonhimpfen/awesome-drone-engineers):** Avionics hardware specifications, airframe CAD models, sensor integration guides, and developer communities.
+- **[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai):** English and Chinese resources for robotics hardware, development software, models, datasets, benchmarks, and learning.
 - **[Awesome Environmental Engineering](https://github.com/brandonhimpfen/awesome-environmental-engineering):** Hydrological modeling software, air quality analysis tools, waste management systems, and climate impact models.
 - **[Awesome Geoengineering](https://github.com/brandonhimpfen/awesome-geoengineering):** Climate intervention models, solar radiation management research, carbon capture frameworks, and governance resources.
 - **[Awesome Mechanical Engineering](https://github.com/brandonhimpfen/awesome-mechanical-engineering):** CAD/CAM software, finite element analysis (FEA) suites, thermodynamics solvers, and kinematic tools.
