@@ -513,6 +513,9 @@ Master core programming languages, web frameworks, software architecture, develo
 - **[Awesome Mobile Development](https://github.com/brandonhimpfen/awesome-mobile-development):** Cross-platform frameworks, native SDKs, CI/CD pipelines, and app store deployment tools for iOS and Android.
 - **[Awesome Mobile Security](https://github.com/brandonhimpfen/awesome-mobile-security):** Reverse engineering toolkits, static analysis scanners, certificate pinning libraries, and penetration testing frameworks.
 
+### Open Source & Community
+- **[Awesome for Non-Programmers](https://github.com/awelist/awesome-for-non-programmers):** Open-source projects, documentation efforts, translations, open data, and beginner guides where non-programmers can contribute without writing code.
+  
 ### Programming Languages
 - **[Awesome C](https://github.com/brandonhimpfen/awesome-c):** Low-level memory management utilities, build systems, core libraries, and system programming resources for C.
 - **[Awesome ColdFusion](https://github.com/brandonhimpfen/awesome-coldfusion):** Application servers, CFML frameworks, web development toolkits, and legacy migration resources.
