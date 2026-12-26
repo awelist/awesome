@@ -1,0 +1,79 @@
+name: Submit an Awesome List
+description: Propose a new first-party or third-party Awesome List for the awelist/awesome index.
+title: "List: <Awesome List Name>"
+labels: ["list-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We use an **Issue-first** workflow for `awelist/awesome`.
+        Third-party lists must meet the [External List Inclusion & Conformance Spec](EXTERNAL_LISTS.md). (`mdsc` and `loom` are optional for third-party repositories.)
+
+  - type: input
+    id: name
+    attributes:
+      label: List name
+      placeholder: "Awesome Example"
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub repository URL
+      placeholder: "https://github.com/org/awesome-example"
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Proposed category
+      placeholder: "Existing or proposed category name"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One concise, neutral sentence explaining the list's scope and audience.
+      placeholder: "A curated list of..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: disclosure
+    attributes:
+      label: Relationship to the repository
+      options:
+        - "Maintainer / Owner"
+        - "Contributor / Team Member"
+        - "No affiliation"
+        - "Other (specify in Additional information)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional information
+      description: Optional notes (launch context, governance links, or disclosure details).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conformance
+    attributes:
+      label: EXTERNAL_LISTS.md Conformance Checks
+      options:
+        - label: The repository is public on GitHub and actively maintained.
+          required: true
+        - label: The `awelist` conformance badge is displayed near the top of `README.md`.
+          required: true
+        - label: Automated scheduled link checking (dead links and redirects) is configured and active.
+          required: true
+        - label: A valid `awesome-lists.json` manifest is present at the repository root.
+          required: true
+        - label: "`CONTRIBUTING.md` clearly states scope, inclusion standards, and Issue-first submissions."
+          required: true

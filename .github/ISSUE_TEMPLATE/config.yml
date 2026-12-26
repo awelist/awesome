@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: External List Inclusion Spec
+    url: https://github.com/awelist/awesome/blob/main/EXTERNAL_LISTS.md
+    about: Review requirements for third-party lists before submitting.
+  - name: Governance
+    url: https://github.com/awelist/awesome/blob/main/GOVERNANCE.md
+    about: Learn how awelist/awesome is maintained and governed.

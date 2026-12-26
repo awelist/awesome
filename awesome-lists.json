@@ -1,12 +1,12 @@
 {
   "template": {
     "name": "awesome-lists",
-    "version": "2.2.0"
+    "version": "2.3.0"
   },
   "repository": {
     "name": "awesome-lists",
     "type": "ecosystem-index",
-    "url": "https://github.com/brandonhimpfen/awesome-lists"
+    "url": "https://github.com/awelist/awesome"
   },
   "governance": {
     "manifesto": "manifesto.md",
@@ -19,7 +19,7 @@
   },
   "resource_evaluation": {
     "framework": "ResourceRank",
-    "repository": "https://github.com/brandonhimpfen/resourcerank",
+    "repository": "https://github.com/resourcerank/resourcerank",
     "status": "experimental",
     "purpose": "Support consistent, transparent, and explainable resource evaluation across the Awesome Lists ecosystem.",
     "dataset_path": "data/evaluations.jsonl"

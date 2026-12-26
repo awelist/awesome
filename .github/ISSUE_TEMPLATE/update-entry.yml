@@ -1,0 +1,41 @@
+name: Update or report a list entry
+description: Suggest a description/category fix, or report a conformance or link issue for an indexed list.
+title: "Update: <Awesome List Name>"
+labels: ["entry-update"]
+body:
+  - type: input
+    id: list_name
+    attributes:
+      label: Indexed list name
+      placeholder: "Awesome Example"
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      placeholder: "https://github.com/org/awesome-example"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: update_type
+    attributes:
+      label: Type of update
+      options:
+        - "Description correction"
+        - "Category move"
+        - "Conformance / badge issue"
+        - "Dead or archived repository"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain what needs to change and include supporting links if applicable.
+    validations:
+      required: true
