@@ -26,6 +26,6 @@
   },
   "integrations": {
     "zenodo": false,
-    "citation_cff": false
+    "citation_cff": true
   }
 }
